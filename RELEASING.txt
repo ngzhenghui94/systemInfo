@@ -23,7 +23,7 @@ systemInfo-<version>.zip and a signed appcast.xml. Existing directories/assets a
 overwritten. Apple submissions and GitHub drafts remain available if a stage fails.
 Do not blindly retry an interrupted notarization; inspect its recorded ID/history.
 
-Binary releases are published to ngzhenghui94/homebrew-tap (systeminfo-v<version>).
+Binary releases are published to questfully/homebrew-tap (systeminfo-v<version>).
 The appcast and cask alone are committed through the app-local .release/update-tap
 clone, fetched/rebased on origin/main before normal push. Authored source is never
 copied into that public artifact repository. No installation occurs during building.
